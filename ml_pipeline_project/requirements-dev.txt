@@ -1,0 +1,25 @@
+# Development dependencies
+-r requirements.txt
+
+# Testing
+pytest>=6.2.5
+pytest-cov>=2.12.1
+pytest-mock>=3.6.1
+
+# Linting
+black>=21.12b0
+flake8>=4.0.1
+isort>=5.10.1
+mypy>=0.931
+
+# Documentation
+sphinx>=4.4.0
+sphinx-rtd-theme>=1.0.0
+sphinx-autodoc-typehints>=1.17.0
+
+# Jupyter for exploration
+jupyter>=1.0.0
+ipykernel>=6.9.0
+
+# Pre-commit hooks
+pre-commit>=2.17.0
