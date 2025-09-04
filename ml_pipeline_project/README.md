@@ -177,7 +177,7 @@ flowchart TD
     K --> L[Export Results]
     
     %% User Interaction
-    L -->|Feedback| A
+    L -->|Results| A
     K -->|Visual Feedback| A
 ```
 
